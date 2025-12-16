@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: "@project.name@"
+  datasource:
+    driverClassName: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://${MYSQL_HOST:localhost}:${MYSQL_PORT:3306}/${MYSQL_SCHEMA:inheritance_sample_db}
+    username: ${MYSQL_USER:root}
+    password: ${MYSQL_PASS:root}
+  jpa:
+    open-in-view: true
+    show-sql: true
